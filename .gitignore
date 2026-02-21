@@ -1,0 +1,21 @@
+# IntelliJ / IDE
+.idea/
+*.iml
+out/
+
+# Java / Maven / Gradle
+target/
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: local config files
+*.local
